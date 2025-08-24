@@ -1,5 +1,5 @@
 [dependencies]
-"wasmer/static-web-server" = "^1"
+"wasmer/static-web-server" = "*"
 
 [fs]
-public = "out"
+public = "build"

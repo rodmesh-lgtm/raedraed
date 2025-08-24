@@ -1,44 +1,44 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with `create-next-app`.
+This is a [Docusaurus 2](https://docusaurus.io/) project, a modern static website generator.
 
-## Getting Started
+## Usage
 
-First, run the development server:
+Install:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+$ yarn
 ```
 
-You can also run the Next.js Static Website template easily using Wasmer (check out the [install guide](https://docs.wasmer.io/install)):
+Develop:
 
-```bash
-npm run build
-wasmer run . -- --port 3000
+```
+$ yarn start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
-## Learn More
+Build:
 
-To learn more about Next.js, take a look at the following resources:
+```
+$ yarn build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+You can run the Docusaurus example using Wasmer (check out the [install guide](https://docs.wasmer.io/install)):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+```bash
+yarn build
+wasmer run . -- --port=3000
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the docusaurus docs.
+
 
 ## Deploy on Wasmer Edge
 
-The easiest way to deploy your Next.js app is to use the [Wasmer Edge](https://wasmer.io/products/edge).
+The easiest way to deploy your Docusaurus app is to use the [Wasmer Edge](https://wasmer.io/products/edge).
 
-Live example: https://wasmer-edge-next-ssg-sample.wasmer.app/
+Live example: https://wasmer-edge-docusaurus-sample.wasmer.app/
 
-First, you'll need to run `npm run build`, and then, to deploy to Wasmer Edge:
+First, you'll need to run `yarn build`, and then, to deploy to Wasmer Edge:
 
 ```bash
 wasmer deploy
