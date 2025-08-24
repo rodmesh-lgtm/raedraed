@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: raedraed
+owner: rodmesh-lgtm
+package: .
